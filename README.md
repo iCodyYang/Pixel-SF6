@@ -1,5 +1,7 @@
 # 像素街霸6 · Pixel SF6
 
+**中文** · [English](README.en.md)
+
 使用 Codex 制作的网页单机**像素版《街霸6》**，招式与帧数参考 [CAPCOM 官方帧数表](https://www.streetfighter.com/6/en-us/character/ryu/frame)，画风参考《街霸 3.3》。
 
 **角色支持**：隆
